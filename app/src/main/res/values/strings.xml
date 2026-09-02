@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">HolaMundo</string>
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="hint_username">Nombre de usuario</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="btn_login">INGRESAR</string>
 </resources>
